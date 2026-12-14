@@ -1,5 +1,5 @@
 # Build args for ODH flow
-ARG GO_BUILDER_IMAGE=registry.access.redhat.com/ubi9/go-toolset@sha256:8e3a6ce6b543d043f5ee4f1f766e71e2b27c6d955c9812db2e32b6d95f2ff096
+ARG GO_BUILDER_IMAGE=registry.access.redhat.com/ubi9/go-toolset@sha256:c789b3c990cffaea55fed05bbcbb878d678d59cb3cb0c2e679c7e39430add291
 ARG BASE_IMAGE=quay.io/aipcc/base-images/cpu-torch2.13-el9.8:1793936818
 
 ################################################################################

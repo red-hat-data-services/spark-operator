@@ -57,6 +57,7 @@ jobs:
             ^cmd/operator/controller/start_test\.go$
             ^cmd/operator/webhook/start_test\.go$
             ^config/component_metadata\.yaml$
+            ^repos\.yaml$
             ^config/overlays/(odh|rhoai|secure-metrics)/
             ^config/rbac/tls-clusterrole(binding)?\.yaml$
             ^examples/openshift/
